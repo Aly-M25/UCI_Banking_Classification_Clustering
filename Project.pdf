@@ -1,0 +1,207 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4269 >>
+stream
+BT /F2 9.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 788.00 Tm (DATA SCIENCE DIPLOMA  /  MACHINE LEARNING) Tj ET
+BT /F2 29.00 Tf 0.064 0.141 0.231 rg 1 0 0 1 48.00 720.00 Tm (Graduation Project) Tj ET
+BT /F2 29.00 Tf 0.064 0.141 0.231 rg 1 0 0 1 48.00 683.00 Tm (Smarter Bank Outreach) Tj ET
+BT /F1 13.00 Tf 0.290 0.389 0.462 rg 1 0 0 1 48.00 650.00 Tm (Predict term-deposit subscription and discover useful customer segments) Tj ET
+BT /F1 13.00 Tf 0.290 0.389 0.462 rg 1 0 0 1 48.00 631.00 Tm (from real marketing campaign records.) Tj ET
+0.055 0.459 0.502 rg 48.00 603.00 499.00 4.00 re f
+BT /F2 9.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 577.00 Tm (THE CHALLENGE) Tj ET
+BT /F1 10.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 558.00 Tm (A bank has limited time for outbound calls. Its marketing team wants evidence to help prioritize likely) Tj ET
+BT /F1 10.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 543.00 Tm (subscribers before a call and understand different customer groups. Build a defensible classification) Tj ET
+BT /F1 10.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 528.00 Tm (model, explore segmentation as a separate business insight, and demonstrate your final predictor in a) Tj ET
+BT /F1 10.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 513.00 Tm (Streamlit application. Explain how the solution could be used, where it may fail, and what the data cannot) Tj ET
+BT /F1 10.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 498.00 Tm (tell us.) Tj ET
+0.940 0.969 0.970 rg 48.00 337.00 499.00 111.00 re f
+0.055 0.459 0.502 rg 48.00 337.00 4.00 111.00 re f
+BT /F2 10.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 62.00 426.00 Tm (DATASET  /  MANDATORY SOURCE) Tj ET
+BT /F1 9.80 Tf 0.100 0.161 0.224 rg 1 0 0 1 62.00 407.00 Tm (UCI Bank Marketing - bank-full.csv, the full older version: 45,211 campaign records, 16 input fields) Tj ET
+BT /F1 9.80 Tf 0.100 0.161 0.224 rg 1 0 0 1 62.00 393.00 Tm (and the binary target y \(term deposit subscribed: yes/no\). It contains numeric and categorical) Tj ET
+BT /F1 9.80 Tf 0.100 0.161 0.224 rg 1 0 0 1 62.00 379.00 Tm (variables, including client information and contact history.) Tj ET
+BT /F1 9.20 Tf 0.055 0.459 0.502 rg 1 0 0 1 62.00 352.00 Tm (Download and documentation: archive.ics.uci.edu/dataset/222/bank+marketing) Tj ET
+BT /F2 15.00 Tf 0.064 0.141 0.231 rg 1 0 0 1 48.00 307.00 Tm (PROJECT OBJECTIVES) Tj ET
+0.970 0.981 0.985 rg 48.00 190.00 243.00 99.00 re f
+0.830 0.887 0.900 RG 0.8 w 48.00 190.00 243.00 99.00 re S
+0.970 0.981 0.985 rg 304.00 190.00 243.00 99.00 re f
+0.830 0.887 0.900 RG 0.8 w 304.00 190.00 243.00 99.00 re S
+BT /F2 10.20 Tf 0.055 0.459 0.502 rg 1 0 0 1 59.00 271.00 Tm (Primary: pre-call prediction) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 254.00 Tm (Estimate the chance of subscription so a team can) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 241.00 Tm (prioritize calls. Choose success measures that) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 228.00 Tm (reflect missed subscribers and unnecessary calls.) Tj ET
+BT /F2 10.20 Tf 0.055 0.459 0.502 rg 1 0 0 1 315.00 271.00 Tm (Secondary: segmentation) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 315.00 254.00 Tm (Find and explain customer groups without using the) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 315.00 241.00 Tm (subscription label. Assess whether the groups) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 315.00 228.00 Tm (offer credible outreach insight.) Tj ET
+BT /F2 10.50 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 164.00 Tm (DECISION BOUNDARY) Tj ET
+BT /F1 9.20 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 147.00 Tm (The prediction is made before the current call. Recorded call duration is unavailable then and must not enter) Tj ET
+BT /F1 9.20 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 133.50 Tm (predictive or segmentation features. Examine the timing of other fields. The data is historical, and repeated) Tj ET
+BT /F1 9.20 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 120.00 Tm (contacts lack a reliable client identifier; discuss the evaluation and use limits.) Tj ET
+0.830 0.887 0.900 RG 0.80 w 48.00 51.00 m 547.28 51.00 l S
+BT /F1 8.00 Tf 0.290 0.389 0.462 rg 1 0 0 1 48.00 35.00 Tm (Machine Learning graduation project) Tj ET
+BT /F1 8.00 Tf 0.290 0.389 0.462 rg 1 0 0 1 513.28 35.00 Tm (01 / 03) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62 347 500 365] /Border [0 0 0] /A << /S /URI /URI (https://archive.ics.uci.edu/dataset/222/bank+marketing) >> >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R] >>
+endobj
+8 0 obj
+<< /Length 5249 >>
+stream
+BT /F2 9.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 788.00 Tm (MANDATORY WORK) Tj ET
+BT /F2 21.00 Tf 0.064 0.141 0.231 rg 1 0 0 1 48.00 752.00 Tm (What you must achieve) Tj ET
+0.830 0.887 0.900 RG 1.00 w 48.00 733.00 m 547.00 733.00 l S
+0.055 0.459 0.502 rg 48.00 697.00 24.00 24.00 re f
+BT /F2 10.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.00 704.00 Tm (1) Tj ET
+BT /F2 11.50 Tf 0.064 0.141 0.231 rg 1 0 0 1 82.00 713.00 Tm (Understand the data and problem) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 695.00 Tm (Define the intended user and decision. Inspect field meanings and data quality. Explore the target and) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 681.60 Tm (important relationships with clear visual and numerical evidence; explain what the findings imply for) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 668.20 Tm (modeling.) Tj ET
+0.055 0.459 0.502 rg 48.00 599.00 24.00 24.00 re f
+BT /F2 10.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.00 606.00 Tm (2) Tj ET
+BT /F2 11.50 Tf 0.064 0.141 0.231 rg 1 0 0 1 82.00 615.00 Tm (Prepare trustworthy features) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 597.00 Tm (Audit missing, unknown, duplicate, unusual and imbalanced values. Make justified cleaning and feature) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 583.60 Tm (decisions, including at least one investigated creation, transformation or removal; assess its effect or) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 570.20 Tm (explain its rejection. Fit learned preprocessing only on training data or within validation folds.) Tj ET
+0.055 0.459 0.502 rg 48.00 486.00 24.00 24.00 re f
+BT /F2 10.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.00 493.00 Tm (3) Tj ET
+BT /F2 11.50 Tf 0.064 0.141 0.231 rg 1 0 0 1 82.00 502.00 Tm (Build and compare classifiers) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 484.00 Tm (Use Python and Scikit-learn. Train at least three taught classification approaches: logistic regression,) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 470.60 Tm (one tree-based ensemble, and one other suitable classifier. Start with a simple reference result. Compare) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 457.20 Tm (performance, complexity and interpretability fairly.) Tj ET
+0.055 0.459 0.502 rg 48.00 382.00 24.00 24.00 re f
+BT /F2 10.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.00 389.00 Tm (4) Tj ET
+BT /F2 11.50 Tf 0.064 0.141 0.231 rg 1 0 0 1 82.00 398.00 Tm (Validate and select) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 380.00 Tm (Keep a held-out test set for final assessment. Use cross-validation and a reasoned hyperparameter) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 366.60 Tm (search for at least one promising model. Report metrics suited to class balance and the decision; explain) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 353.20 Tm (false positives and negatives, check overfitting or underfitting, and justify the final choice. Do not tune) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 339.80 Tm (on the test set.) Tj ET
+0.055 0.459 0.502 rg 48.00 256.00 24.00 24.00 re f
+BT /F2 10.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.00 263.00 Tm (5) Tj ET
+BT /F2 11.50 Tf 0.064 0.141 0.231 rg 1 0 0 1 82.00 272.00 Tm (Explore customer segments) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 254.00 Tm (Apply at least one clustering method taught in the diploma to target-free, appropriately prepared) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 240.60 Tm (features. Evaluate and profile the groups, then explain a practical use or why segmentation is not useful.) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 227.20 Tm (Keep this distinct from predictive accuracy.) Tj ET
+0.055 0.459 0.502 rg 48.00 173.00 24.00 24.00 re f
+BT /F2 10.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.00 180.00 Tm (6) Tj ET
+BT /F2 11.50 Tf 0.064 0.141 0.231 rg 1 0 0 1 82.00 189.00 Tm (Deliver a working decision tool) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 171.00 Tm (Build a Streamlit app that loads the trained model with its required preprocessing, accepts valid pre-call) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 157.60 Tm (inputs, and performs new inference. Present the result for a marketing user. Test the app with example) Tj ET
+BT /F1 9.25 Tf 0.100 0.161 0.224 rg 1 0 0 1 82.00 144.20 Tm (inputs and describe its limits.) Tj ET
+0.940 0.969 0.970 rg 48.00 57.00 499.00 68.00 re f
+BT /F2 9.50 Tf 0.055 0.459 0.502 rg 1 0 0 1 61.00 105.00 Tm (FREEDOM TO DECIDE) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 61.00 89.00 Tm (Choose your preprocessing, engineered features, third classifier, clustering method, search space,) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 61.00 76.40 Tm (visualizations and app experience. Explain important choices. PCA, class balancing and extra models are) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 61.00 63.80 Tm (optional when useful.) Tj ET
+0.830 0.887 0.900 RG 0.80 w 48.00 51.00 m 547.28 51.00 l S
+BT /F1 8.00 Tf 0.290 0.389 0.462 rg 1 0 0 1 48.00 35.00 Tm (Show evidence and explain decisions) Tj ET
+BT /F1 8.00 Tf 0.290 0.389 0.462 rg 1 0 0 1 513.28 35.00 Tm (02 / 03) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 5848 >>
+stream
+BT /F2 9.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 788.00 Tm (SUBMISSION AND ASSESSMENT) Tj ET
+BT /F2 21.00 Tf 0.064 0.141 0.231 rg 1 0 0 1 48.00 752.00 Tm (Deliverables and rubric) Tj ET
+0.830 0.887 0.900 RG 1.00 w 48.00 733.00 m 547.00 733.00 l S
+BT /F2 12.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 704.00 Tm (REQUIRED DELIVERABLES) Tj ET
+0.970 0.981 0.985 rg 48.00 582.00 243.00 105.00 re f
+0.830 0.887 0.900 RG 0.8 w 48.00 582.00 243.00 105.00 re S
+0.970 0.981 0.985 rg 304.00 582.00 243.00 105.00 re f
+0.830 0.887 0.900 RG 0.8 w 304.00 582.00 243.00 105.00 re S
+BT /F2 10.40 Tf 0.064 0.141 0.231 rg 1 0 0 1 59.00 666.00 Tm (Jupyter notebook \(.ipynb\)) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 648.00 Tm (A complete, ordered and reproducible workflow:) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 635.50 Tm (problem framing, data inspection, EDA, preparation,) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 623.00 Tm (experiments, validation, selected model,) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 610.50 Tm (segmentation, conclusions and limitations. Use) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 598.00 Tm (Markdown to explain evidence and choices.) Tj ET
+BT /F2 10.40 Tf 0.064 0.141 0.231 rg 1 0 0 1 315.00 666.00 Tm (Streamlit application) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 315.00 648.00 Tm (Working source code and the fitted model and) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 315.00 635.50 Tm (preprocessing artifacts for local inference. The) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 315.00 623.00 Tm (app must use the trained solution on new input,) Tj ET
+BT /F1 9.00 Tf 0.100 0.161 0.224 rg 1 0 0 1 315.00 610.50 Tm (rather than only display plots or notebook results.) Tj ET
+BT /F2 12.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 558.00 Tm (SUBMISSION GUIDELINES) Tj ET
+BT /F1 9.20 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 540.00 Tm (Submit the notebook, Streamlit source, saved artifacts and a short README with setup and run instructions. Include) Tj ET
+BT /F1 9.20 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 526.80 Tm (dependencies and identify the exact dataset version and source. Keep paths portable so another person can) Tj ET
+BT /F1 9.20 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 513.60 Tm (rerun the notebook and start the app. Any platform, date or team rules will be communicated separately by the) Tj ET
+BT /F1 9.20 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 500.40 Tm (instructor.) Tj ET
+BT /F2 12.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 454.00 Tm (EVALUATION RUBRIC) Tj ET
+1.000 1.000 1.000 rg 48.00 402.00 499.00 25.00 re f
+BT /F1 9.15 Tf 0.064 0.141 0.231 rg 1 0 0 1 58.00 410.00 Tm (Problem framing, data understanding, EDA and interpretation) Tj ET
+BT /F2 9.30 Tf 0.064 0.141 0.231 rg 1 0 0 1 515.00 410.00 Tm (15) Tj ET
+0.965 0.976 0.978 rg 48.00 377.00 499.00 25.00 re f
+BT /F1 9.15 Tf 0.064 0.141 0.231 rg 1 0 0 1 58.00 385.00 Tm (Cleaning, feature decisions, preprocessing and leakage control) Tj ET
+BT /F2 9.30 Tf 0.064 0.141 0.231 rg 1 0 0 1 515.00 385.00 Tm (20) Tj ET
+1.000 1.000 1.000 rg 48.00 352.00 499.00 25.00 re f
+BT /F1 9.15 Tf 0.064 0.141 0.231 rg 1 0 0 1 58.00 360.00 Tm (Classifier implementation, comparison and model choice) Tj ET
+BT /F2 9.30 Tf 0.064 0.141 0.231 rg 1 0 0 1 515.00 360.00 Tm (20) Tj ET
+0.965 0.976 0.978 rg 48.00 327.00 499.00 25.00 re f
+BT /F1 9.15 Tf 0.064 0.141 0.231 rg 1 0 0 1 58.00 335.00 Tm (Cross-validation, tuning, evaluation and error analysis) Tj ET
+BT /F2 9.30 Tf 0.064 0.141 0.231 rg 1 0 0 1 515.00 335.00 Tm (15) Tj ET
+1.000 1.000 1.000 rg 48.00 302.00 499.00 25.00 re f
+BT /F1 9.15 Tf 0.064 0.141 0.231 rg 1 0 0 1 58.00 310.00 Tm (Target-free clustering, evaluation and segment profiles) Tj ET
+BT /F2 9.30 Tf 0.064 0.141 0.231 rg 1 0 0 1 515.00 310.00 Tm (10) Tj ET
+0.965 0.976 0.978 rg 48.00 277.00 499.00 25.00 re f
+BT /F1 9.15 Tf 0.064 0.141 0.231 rg 1 0 0 1 58.00 285.00 Tm (Functional Streamlit inference and usable presentation) Tj ET
+BT /F2 9.30 Tf 0.064 0.141 0.231 rg 1 0 0 1 515.00 285.00 Tm (15) Tj ET
+1.000 1.000 1.000 rg 48.00 252.00 499.00 25.00 re f
+BT /F1 9.15 Tf 0.064 0.141 0.231 rg 1 0 0 1 58.00 260.00 Tm (Notebook clarity, reproducibility and honest limitations) Tj ET
+BT /F2 9.30 Tf 0.064 0.141 0.231 rg 1 0 0 1 509.00 260.00 Tm (5) Tj ET
+0.900 0.947 0.945 rg 48.00 227.00 499.00 25.00 re f
+BT /F2 9.15 Tf 0.064 0.141 0.231 rg 1 0 0 1 58.00 235.00 Tm (TOTAL) Tj ET
+BT /F2 9.30 Tf 0.064 0.141 0.231 rg 1 0 0 1 509.00 235.00 Tm (100) Tj ET
+BT /F2 12.00 Tf 0.055 0.459 0.502 rg 1 0 0 1 48.00 211.00 Tm (OPTIONAL ENHANCEMENTS) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 194.00 Tm (Explore PCA if it helps; compare another classifier or clustering approach; analyze decision thresholds or) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 181.00 Tm (outreach capacity; add careful interpretability or a model card; or improve app accessibility and usability. These) Tj ET
+BT /F1 9.10 Tf 0.100 0.161 0.224 rg 1 0 0 1 48.00 168.00 Tm (do not replace mandatory work.) Tj ET
+0.940 0.969 0.970 rg 48.00 80.00 499.00 57.00 re f
+BT /F1 8.90 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 119.00 Tm (Data cautions: UCI reports no blank missing values for this file, but categories such as 'unknown' appear. Do not) Tj ET
+BT /F1 8.90 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 106.50 Tm (invent missing-data treatments. The records are from earlier campaigns; test performance is not a guarantee) Tj ET
+BT /F1 8.90 Tf 0.100 0.161 0.224 rg 1 0 0 1 59.00 94.00 Tm (for today's customers.) Tj ET
+0.830 0.887 0.900 RG 0.80 w 48.00 51.00 m 547.28 51.00 l S
+BT /F1 8.00 Tf 0.290 0.389 0.462 rg 1 0 0 1 48.00 35.00 Tm (Source: UCI Bank Marketing \(Moro, Rita & Cortez, 2014\) / CC BY 4.0) Tj ET
+BT /F1 8.00 Tf 0.290 0.389 0.462 rg 1 0 0 1 513.28 35.00 Tm (03 / 03) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000004653 00000 n 
+0000004820 00000 n 
+0000004978 00000 n 
+0000010278 00000 n 
+0000010420 00000 n 
+0000016320 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+16464
+%%EOF
