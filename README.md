@@ -1,59 +1,73 @@
 # Bank Marketing Graduation Project
 
-This project studies pre-call prioritization for a term-deposit marketing
-campaign using UCI's `bank-full.csv` dataset.
+Predict term-deposit subscriptions from bank marketing records and explore
+customer segments with K-Means. The consolidated notebook covers EDA,
+preprocessing, classifier comparison, SMOTENC and undersampling, hyperparameter
+tuning, evaluation, threshold experiments, and clustering.
 
-## Notebook order
+## Project files
 
-Run the notebooks in this order from the project root (or set the notebook
-working directory to the project root):
+- `notebooks/UCI_Banking_Project.ipynb` — finalized notebook
+- `src/app.py` — Streamlit assessment interface
+- `src/` — shared project modules
+- `models/bank_marketing_pipeline.joblib` — saved inference pipeline
+- `data/raw/bank-full.csv` and `bank-names.txt` — dataset and field notes
+- `requirements.txt` — Python dependencies
 
-1. `notebooks/EDA.ipynb` — data quality checks, target and feature exploration.
-2. `notebooks/Preprocessing.ipynb` — feature decisions, stratified holdout split,
-   and leakage-safe preprocessing setup.
-3. `notebooks/Modeling.ipynb` — majority reference, decision-tree baseline,
-   model comparison, cross-validation, tuning, and final held-out test results.
-4. `notebooks/Segmentation.ipynb` — target-free clustering and segment profiles.
+## Dataset
 
-`notebooks/Graduation_Project.ipynb` is the consolidated, ordered workflow for
-submission. It presents the same project stages in one notebook.
+The project uses **bank-full.csv**, the original full version of UCI Bank
+Marketing, with 45,211 records, 16 input fields and target `y`. It is distinct
+from `bank-additional-full.csv`. The notebook reads the semicolon-delimited
+file from `data/raw/`.
 
-## Data and prediction boundary
-
-Place the UCI full dataset at `data/raw/bank-full.csv`. The supplied data notes
-are in `data/raw/bank-names.txt`. The target is `y` (`yes` / `no`).
-
-The project predicts before the current call. The shared preparation code
-excludes `duration`, the total current-campaign `campaign` count, and the
-recorded current-contact `day` and `month`, because these values are not
-established as available before the call. If a planned call date is available
-in a real use case, evaluate calendar features separately using that planned
-date. `pdays == -1` means no contact in a previous campaign; the numeric value
-is retained and a `previously_contacted` indicator is added.
-
-Exact duplicate rows are removed. There is no reliable client identifier, so a
-random split cannot guarantee separation of repeated records from the same
-person. The records are historical; performance is not evidence of current
-campaign performance.
+Source [UCI Bank Marketing, dataset 222](https://archive.ics.uci.edu/dataset/222/bank+marketing),
+distributed in `bank.zip`. Credit to Moro, Rita and Cortez,
+[Bank Marketing](https://doi.org/10.24432/C5K306), CC BY 4.0.
 
 ## Setup
 
-Use Python 3.10 or newer, install the packages in `requirements.txt`, and
-launch Jupyter from the project directory. For example:
+From the project root, create a virtual environment and install dependencies.
+The notebook records Python 3.14.5 as its kernel version.
 
-```text
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-jupyter lab
 ```
 
-## Streamlit app
+On macOS or Linux, activate with `source .venv/bin/activate`.
 
-Run the Modeling notebook through the artifact-saving cell, then start the app:
+## Run the notebook
 
-```text
-streamlit run src/app.py
+```powershell
+python -m jupyter lab
 ```
 
-The notebook saves the fitted inference pipeline at
-`models/bank_marketing_pipeline.joblib`. The app asks for pre-call inputs and
-reports a model estimate, not a guarantee of subscription.
+Open `notebooks/UCI_Banking_Project.ipynb`, select the environment's Python
+kernel, and run cells from top to bottom. The model-saving cell writes
+`models/bank_marketing_pipeline.joblib`. Cross-validation and grid searches
+can take considerable time and memory.
+
+## Run the app
+
+From the project root, with the environment activated
+
+```powershell
+python -m streamlit run src/app.py
+```
+
+The app loads the saved pipeline and displays a subscription estimate. If the
+artifact is missing or incompatible with your installed library versions, rerun
+the notebook's model-training and saving cells in the same environment. Load
+only trusted joblib artifacts.
+
+## Interpretation and limits
+
+The saved model uses historical campaign fields, including recorded contact
+day, month and campaign count. The app accepts planned values for these fields,
+so pre-call performance with those inputs has not been established. The
+notebook explores a 0.45 classification threshold; the app displays the model
+probability without applying that threshold. Historical results may not
+generalize to current campaigns, and the dataset lacks reliable client IDs.
+The app is a project prototype.
